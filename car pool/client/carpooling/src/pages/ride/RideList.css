@@ -1,0 +1,149 @@
+/* Page layout */
+.rides-page {
+  background-color: #f6f7fb;
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 2rem;
+}
+
+/* Ride cards list */
+.rides-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Individual card */
+.ride-card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem 2rem;
+  /* display: flex;
+  justify-content: space-between;
+  align-items: center; */
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.ride-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Left section (route + driver) */
+.ride-locations {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.arrow {
+  color: #5b21b6;
+  margin: 0 4px;
+}
+
+.ride-driver {
+  color: #555;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* Right section (date, time, seats, price, button) */
+.ride-info {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.ride-date p {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.ride-time {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111;
+  margin-top: 0.2rem;
+}
+
+.ride-seats p {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.ride-price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #5b21b6;
+}
+
+/* Details button */
+.details-btn {
+  background: none;
+  border: none;
+  color: #5b21b6;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.details-btn:hover {
+  color: #7c3aed;
+}
+
+/* Status messages */
+.status-msg,
+.no-rides-msg {
+  text-align: center;
+  padding: 3rem;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.status-msg.error {
+  color: #e11d48;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ride-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.2rem 1.5rem;
+  }
+
+  .ride-info {
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 1rem;
+    gap: 1rem;
+  }
+
+  .ride-price {
+    font-size: 1.1rem;
+  }
+}
+
+.ride-main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

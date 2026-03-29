@@ -1,0 +1,171 @@
+/* General layout */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+}
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.profile-card {
+  background-color: #151823;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 850px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  border: 1px solid #222437;
+}
+
+h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #fff;
+}
+
+h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #b3b4c4;
+  border-bottom: 1px solid #222437;
+  padding-bottom: 0.5rem;
+}
+
+.profile-section,
+.driver-section {
+  margin-bottom: 2rem;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Form */
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #b0b2c3;
+  margin-bottom: 0.4rem;
+}
+
+.input {
+  background-color: #1e2030;
+  border: 1px solid #2a2c3d;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  color: #fff;
+  font-size: 1rem;
+  width: 100%;
+  transition: 0.2s;
+}
+
+.input:focus {
+  border-color: #5865f2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(88, 101, 242, 0.2);
+}
+
+.error {
+  color: #f87171;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+/* Button */
+.save-btn {
+  background: linear-gradient(90deg, #5865f2, #4e54c8);
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: 0.2s;
+}
+
+.save-btn:hover {
+  background: linear-gradient(90deg, #4e54c8, #5865f2);
+  transform: translateY(-1px);
+}
+
+.save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Driver Info */
+.driver-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: #999ab5;
+}
+
+.value {
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge.approved {
+  background-color: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.badge.pending {
+  background-color: rgba(234, 179, 8, 0.2);
+  color: #eab308;
+}
+
+/* No driver profile */
+.no-driver {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #5865f2;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Loading state */
+.loading {
+  color: #aaa;
+  text-align: center;
+  margin-top: 5rem;
+  font-size: 1.1rem;
+}

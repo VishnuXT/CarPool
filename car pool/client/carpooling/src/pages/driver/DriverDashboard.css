@@ -1,0 +1,177 @@
+/* --- Global Reset & Container --- */
+body {
+  background-color: #f7f9fc; /* Light background for the overall app */
+  color: #333;
+  line-height: 1.6;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto; /* Center the container */
+  padding: 2rem 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* --- Headings and Text --- */
+.dashboard-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c3e50; /* Darker heading color */
+  margin-bottom: 2rem;
+  border-bottom: 3px solid #007bff; /* Underline for emphasis */
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #34495e;
+    margin-bottom: 0.5rem;
+}
+
+.section-description {
+    color: #7f8c8d;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+
+/* --- Stats Grid --- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Softer, more pronounced shadow */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  border-left: 5px solid #007bff; /* Accent color bar */
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card h3 {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #7f8c8d;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+  font-size: 2.5rem; /* Larger value */
+  color: #007bff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --- Section Main (Quick Actions) --- */
+.section-main {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.actions {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  /* Align buttons to the start of the section */
+  justify-content: flex-start; 
+}
+
+
+/* --- Buttons --- */
+.btn-primary-ride,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  height: auto; /* Allow padding to determine height */
+  min-width: 180px;
+  justify-content: center;
+}
+
+.btn-primary-ride{
+  background-color: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+}
+
+.btn-primary-ride:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #34495e;
+  border: 1px solid #bdc3c7;
+}
+
+.btn-secondary:hover {
+  background-color: #ecf0f1;
+  border-color: #95a5a6;
+  color: #2c3e50;
+}
+
+
+/* --- Badges (Status Indicators) --- */
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-approved {
+  background-color: #d4edda; /* Light Green */
+  color: #155724; /* Dark Green Text */
+  border: 1px solid #c3e6cb;
+}
+
+.badge-pending {
+  background-color: #fff3cd; /* Light Yellow */
+  color: #856404; /* Dark Yellow Text */
+  border: 1px solid #ffeeba;
+}
+
+/* --- Loading and Error States --- */
+.loading,
+.error {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.error {
+    color: #dc3545;
+    background-color: #f8d7da;
+}
